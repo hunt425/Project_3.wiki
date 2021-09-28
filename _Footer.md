@@ -1,0 +1,1 @@
+The prompt for this program was for the user to enter a number and then the program would guess that number
